@@ -1,0 +1,6 @@
+numpy==2.3.5
+scipy==1.16.3
+torch==2.11.0
+scikit-learn==1.7.2
+matplotlib==3.10.6
+markdown==3.8
