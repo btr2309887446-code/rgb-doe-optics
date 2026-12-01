@@ -1,0 +1,11 @@
+{
+  "baseline":{"tag":"V2","shift":0.8,"d":-0.042,"h_factor":0.35},
+  "range":"380:5:780 plus 560.5 nm; original 8 regressions and 2 reserved double gratings",
+  "new_holdout":[[[137.2,-29.0],[76.3,54.0]],[[104.8,37.0],[67.1,-18.0]]],
+  "design_waves":[380,480,580,680,780],"design_ids":[0,1,2,3],
+  "plane":"argmax absolute difference of red and blue fourth powers of transmitted rms radius (in mm) of bars80, all existing planes except first; no holdout",
+  "phase_waves_at_larger_rms":[-0.5,-0.2,-0.08,-0.03,0,0.03,0.08,0.2,0.5],
+  "selection":"joint peak limit then minimum worst L2 then mean L2 on design cases. All other parameters fixed. No adaptive trials after holdout.",
+  "physics":"same scalar ASM; added unwrapped fused silica relief sampled 3.125 um and rounded to 16 nm height; signed relative sag; 580 nm reference; unchanged stops, camera and total length",
+  "checks":"both arms at endpoints, center, worst and nearest 10% from both sides (per arm), full 10 inputs at worst wave, otherwise selected cases; sub5 window8 and sub4 window9.6. Vector change<=1%, same peaks and same pass/fail. All other data production grid only."
+}

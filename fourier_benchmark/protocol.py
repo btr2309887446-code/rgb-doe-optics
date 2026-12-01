@@ -1,0 +1,7 @@
+from model import *
+import subprocess,sys
+sys.dont_write_bytecode=True
+def protocol():
+    old=json.loads((OLD/'数据'/'protocol.json').read_text(encoding='utf8'))
+    dump('protocol.json',dict(old,inputs=NAMES,physical_inputs=['archive double slit','160 um sinusoidal amplitude grating','80 um sinusoidal amplitude grating','archive asymmetric rank-two field','2/3 of bars160 + 1/3 of bars80 (amplitudes)','160 um grating with frequency vector at +30 degrees'],wavelength_nm={b:v.tolist() for b,v in WAVES.items()},pb='common pixel-held exp(2*pi*i*5*x_cell/3.2mm)',intermediate_stop='square +/-3.2 mm; independent of numerical width',sampling=dict(production_subpixels=4,width_mm=8,refined_subpixels=5,wider_mm=9.6,reference_subpixels=[8,16],camera_integration='cell overlap'),design_inputs='none; optimization fits ABCD matrix on 41 Chebyshev design nodes in each interval',roi='disk radius 30 um centered on analytic positive-order centers; entire camera for slits/asym; same mask on reference and observation',centers_um={name:(np.array(centers(i))*1e6).tolist() for i,name in enumerate(NAMES)},equal_max_relative=2e-6,distance='minimum Euclidean distance of tied peak sets, larger error of two orders for dual',power='output pixel power divided by input power, unity response',numeric='<=1% vector change and zero designated pixel shift for both refinements; any observed crossing of joint acceptance is indeterminate',reference_hash=sha(OUT/'reference.npy'),prescription_hash=sha(OUT/'prescriptions.json')))
+if __name__=='__main__':protocol()

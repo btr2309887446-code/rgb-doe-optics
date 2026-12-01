@@ -1,0 +1,29 @@
+{
+  "s": 0.8,
+  "design_inputs": [
+    2
+  ],
+  "scales": [
+    0.8,
+    1.0,
+    1.2
+  ],
+  "offsets": [
+    -0.036,
+    -0.024,
+    -0.012
+  ],
+  "design_waves": "two band endpoints",
+  "validation_inputs": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "validation_waves": "two endpoints, center and two off-design midpoints on original grid",
+  "grids": "production sub=4, width=8 mm; no convergence claim"
+}

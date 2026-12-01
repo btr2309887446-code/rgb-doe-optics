@@ -1,0 +1,12 @@
+{
+  "candidates": [
+    "N1",
+    "N0",
+    "N2",
+    "V1",
+    "V2"
+  ],
+  "metrics": 2872,
+  "checks": 232,
+  "code": "6a13c3fe55969faa06ed9bb249ba6279c0978284caaa465ff5abac7e303486af"
+}

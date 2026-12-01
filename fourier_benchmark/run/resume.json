@@ -1,0 +1,21 @@
+{
+  "pending": [],
+  "complete_files": 1191,
+  "metric_rows": 7146,
+  "main_angular": 882,
+  "commands": "../README.md",
+  "matplotlib": "3.10.8",
+  "driver": "610.88",
+  "code_hash": {
+    "audit.py": "d034326e543d8512b3819b8937ac63aa6fc31bab91c8fff9cc7b50328387f3dd",
+    "design_checks.py": "e197ae136f12bd2e73269e0c5fefa813b0c0fec5b8488a3077a57ec8e875ab94",
+    "figures.py": "859ba9068cebd37ef89faea1dfc7a9764a648baf8048cfc072ae919e89e92c51",
+    "model.py": "5c99f80f4c1a6dd9a91a640e1d1f1beb086df347ce5ffadede4d7ae05561840b",
+    "prepare.py": "c691650bfb3a376f34351e3a42966c890bb095f6c34306bc07c8b66d4c5b96d9",
+    "propagate.py": "92ef81ee49a0221a3fbeaf5f7387623fbf45ffbb98b5c68998ca37575e63b0d4",
+    "protocol.py": "64af4e60252e0590252b42732ddd6281ebbaafea0870e46f41bb21e420b56f71",
+    "report.py": "d92a9cb27b48bfbc247e326c5bce74167ec10eba28ba461cfe2bf461873af7de",
+    "sweep.py": "4cdf41192c242b97e44b79757713a79db9a4c55a0395e557c7f2e48a26ca747f",
+    "verify.py": "73d3b8c9c2f11491e9b29dceb376494a352e31e120fe36c4c367d68ac0270f1e"
+  }
+}

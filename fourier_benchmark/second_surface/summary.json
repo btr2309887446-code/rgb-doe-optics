@@ -1,0 +1,130 @@
+{
+  "control": {
+    "all": {
+      "n": 820,
+      "passed": 683,
+      "worst": {
+        "arm": "control",
+        "nm": 780.0,
+        "i": 2,
+        "l2": 0.15533168937998448,
+        "peak_um": 0.0,
+        "peak1_um": 0.0,
+        "peak2_um": "",
+        "eff": 0.9590462426483999,
+        "shape_l1": 0.19705379652069965,
+        "dual_ratio": "",
+        "dual_ref": "",
+        "grid_pass": false
+      },
+      "max_peak": 5.0
+    },
+    "old": {
+      "n": 656,
+      "passed": 553,
+      "worst": {
+        "arm": "control",
+        "nm": 780.0,
+        "i": 2,
+        "l2": 0.15533168937998448,
+        "peak_um": 0.0,
+        "peak1_um": 0.0,
+        "peak2_um": "",
+        "eff": 0.9590462426483999,
+        "shape_l1": 0.19705379652069965,
+        "dual_ratio": "",
+        "dual_ref": "",
+        "grid_pass": false
+      },
+      "max_peak": 5.0
+    },
+    "holdout": {
+      "n": 164,
+      "passed": 130,
+      "worst": {
+        "arm": "control",
+        "nm": 780.0,
+        "i": 9,
+        "l2": 0.15379804865633862,
+        "peak_um": 0.0,
+        "peak1_um": 0.0,
+        "peak2_um": 0.0,
+        "eff": 0.9600018457395522,
+        "shape_l1": 0.19032830092453853,
+        "dual_ratio": 2.2656794967713068,
+        "dual_ref": 2.260940557047174,
+        "grid_pass": false
+      },
+      "max_peak": 0.0
+    }
+  },
+  "candidate": {
+    "all": {
+      "n": 820,
+      "passed": 683,
+      "worst": {
+        "arm": "candidate",
+        "nm": 780.0,
+        "i": 2,
+        "l2": 0.15533168937998448,
+        "peak_um": 0.0,
+        "peak1_um": 0.0,
+        "peak2_um": "",
+        "eff": 0.9590462426483999,
+        "shape_l1": 0.19705379652069965,
+        "dual_ratio": "",
+        "dual_ref": "",
+        "grid_pass": false
+      },
+      "max_peak": 5.0
+    },
+    "old": {
+      "n": 656,
+      "passed": 553,
+      "worst": {
+        "arm": "candidate",
+        "nm": 780.0,
+        "i": 2,
+        "l2": 0.15533168937998448,
+        "peak_um": 0.0,
+        "peak1_um": 0.0,
+        "peak2_um": "",
+        "eff": 0.9590462426483999,
+        "shape_l1": 0.19705379652069965,
+        "dual_ratio": "",
+        "dual_ref": "",
+        "grid_pass": false
+      },
+      "max_peak": 5.0
+    },
+    "holdout": {
+      "n": 164,
+      "passed": 130,
+      "worst": {
+        "arm": "candidate",
+        "nm": 780.0,
+        "i": 9,
+        "l2": 0.15379804865633862,
+        "peak_um": 0.0,
+        "peak1_um": 0.0,
+        "peak2_um": 0.0,
+        "eff": 0.9600018457395522,
+        "shape_l1": 0.19032830092453853,
+        "dual_ratio": 2.2656794967713068,
+        "dual_ref": 2.260940557047174,
+        "grid_pass": false
+      },
+      "max_peak": 0.0
+    }
+  },
+  "grid": {
+    "control": {
+      "checks": 28,
+      "failed": 7
+    },
+    "candidate": {
+      "checks": 28,
+      "failed": 7
+    }
+  }
+}

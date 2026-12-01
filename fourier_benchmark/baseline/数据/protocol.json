@@ -1,0 +1,18 @@
+{
+  "input_width_mm": 3.2,
+  "gaussian_radius_mm": 1,
+  "intermediate_half_stop_mm": 3.2,
+  "camera_pitch_um": 5,
+  "window_um": 640,
+  "phase_pixel_um": 3.125,
+  "reference_K_m2": 1.1210000000000002e-08,
+  "threshold_relative_l2": 0.1,
+  "threshold_peak_um": 5,
+  "inputs": [
+    "slits",
+    "bars160",
+    "bars80",
+    "asym"
+  ],
+  "calibration": "absolute propagation normalization, unity responsivity"
+}

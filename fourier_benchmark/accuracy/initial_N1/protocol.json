@@ -1,0 +1,87 @@
+{
+  "protocol": {
+    "train_nm": {
+      "narrow": [
+        488.0,
+        524.25,
+        560.5,
+        596.75,
+        633.0
+      ],
+      "visible": [
+        380.0,
+        480.0,
+        580.0,
+        680.0,
+        780.0
+      ]
+    },
+    "train_inputs": [
+      "slits",
+      "bars160",
+      "bars80",
+      "asym"
+    ],
+    "regression": [
+      "slits",
+      "bars160",
+      "bars80",
+      "asym",
+      "dual",
+      "rot30"
+    ],
+    "blind": [
+      [
+        [
+          141.3,
+          17.0
+        ],
+        [
+          87.7,
+          -41.0
+        ]
+      ],
+      [
+        [
+          119.1,
+          68.0
+        ],
+        [
+          73.9,
+          13.0
+        ]
+      ]
+    ],
+    "design": "3 relay translations times 3 first-lens power offsets; matched 9 trials per arm",
+    "shift_fractions": [
+      -0.8,
+      0,
+      0.8
+    ],
+    "power_offsets_m_inv": [
+      -0.012,
+      0,
+      0.012
+    ],
+    "surface": "unwrapped fused silica relief, sampled 3.125 um, fixed 16 nm height steps, conditional; fixed axial prediction h",
+    "production": [
+      4,
+      8.0
+    ],
+    "fine": [
+      5,
+      8.0
+    ],
+    "wide": [
+      4,
+      9.6
+    ],
+    "critical_l2": [
+      0.09,
+      0.11
+    ],
+    "verdict": "abs pixel L2 <=0.10 AND peak <=5um; both refinements <=1% and no peak-pixel change or verdict flip",
+    "objective": "minimum maximum whole-image relative L2 over 5 wavelengths x 4 inputs, peak violations ranked first"
+  },
+  "code_data_hash": "bef720ad1ee26f7a726ea50ebe4040d691340a0ba9dcb8fcfef3c797cc098d4d"
+}

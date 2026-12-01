@@ -1,0 +1,16 @@
+{
+  "python": "3.13.7 (tags/v3.13.7:bcee1c3, Aug 14 2025, 14:15:11) [MSC v.1944 64 bit (AMD64)]",
+  "system": "Windows-11-10.0.26200-SP0",
+  "numpy": "2.2.6",
+  "scipy": "1.16.3",
+  "torch": "2.11.0+cu130",
+  "cuda": "13.0",
+  "gpu": "NVIDIA GeForce RTX 5060 Ti",
+  "git": "76afa5e42b729db23c3cf5e923ec80908b20dffc",
+  "archive_sources": {
+    "复现\\prescription.py": "ac2c3d480a5ea0367555d2505f7294bf4237220bdb816019072ab39fb2166468",
+    "数据\\处方.json": "ac1d0e8725cadbcc136dfb391e2d214cc1476946db4fadeaf24f6a2e0854b1ca",
+    "数据\\protocol.json": "76abfe3a90e82011889eba6e07e15b7ac54d8012e6cb76b72b2494aa7c10d70d"
+  },
+  "validation": "044480800558c686f4c688ded2fe1fa9c2c8629686b90c411c71fba11ee2f2c8"
+}

@@ -1,0 +1,101 @@
+joint screen 1 /22
+joint screen 2 /22
+joint screen 3 /22
+joint screen 4 /22
+joint screen 5 /22
+joint screen 6 /22
+joint screen 7 /22
+joint screen 8 /22
+joint screen 9 /22
+joint screen 10 /22
+joint screen 11 /22
+joint screen 12 /22
+joint screen 13 /22
+joint screen 14 /22
+joint screen 15 /22
+joint screen 16 /22
+joint screen 17 /22
+joint screen 18 /22
+joint screen 19 /22
+joint screen 20 /22
+joint screen 21 /22
+joint screen 22 /22
+geometry screen 1 /22
+geometry screen 2 /22
+geometry screen 3 /22
+geometry screen 4 /22
+geometry screen 5 /22
+geometry screen 6 /22
+geometry screen 7 /22
+geometry screen 8 /22
+geometry screen 9 /22
+geometry screen 10 /22
+geometry screen 11 /22
+geometry screen 12 /22
+geometry screen 13 /22
+geometry screen 14 /22
+geometry screen 15 /22
+geometry screen 16 /22
+geometry screen 17 /22
+geometry screen 18 /22
+geometry screen 19 /22
+geometry screen 20 /22
+geometry screen 21 /22
+geometry screen 22 /22
+geometry design 1 /16 [0.0, 0.15533168937998448, 0.06442437040089412]
+geometry design 2 /16 [0.0, 0.12113998683739237, 0.04851262838630397]
+geometry design 3 /16 [0.0, 0.12175161440851948, 0.049934656401269095]
+geometry design 4 /16 [0.0, 0.16176220049437848, 0.0919393241537934]
+geometry design 5 /16 [0.0, 0.24283152477116815, 0.1447892219586347]
+geometry design 6 /16 [0.0, 0.13193657578968038, 0.06678095499242741]
+geometry design 7 /16 [0.0, 0.1851522044810869, 0.08141361829215327]
+geometry design 8 /16 [0.0, 0.17189233749741836, 0.06864149088237177]
+geometry design 9 /16 [0.0, 0.1435950188095549, 0.05036406704199165]
+geometry design 10 /16 [0.0, 0.22313027126568755, 0.07602441714540303]
+geometry design 11 /16 [0.0, 0.19304204686352544, 0.10825737778027672]
+geometry design 12 /16 [0.0, 0.14944609145211818, 0.06269217134329502]
+geometry design 13 /16 [0.0, 0.11357945105380977, 0.05637658621141346]
+geometry design 14 /16 [0.0, 0.11480569316823876, 0.053740129271798234]
+geometry design 15 /16 [0.0, 0.13309154567219603, 0.046978843709052684]
+geometry design 16 /16 [0.0, 0.15567587129181287, 0.04966022421923987]
+joint design 1 /16 [0.0, 0.15533168937998448, 0.06442437040089412]
+joint design 2 /16 [0.0, 0.15292718326568103, 0.06467643841918137]
+joint design 3 /16 [0.0, 0.211548949161623, 0.0949049419054942]
+joint design 4 /16 [0.0, 0.15897139994600967, 0.04910200495955279]
+joint design 5 /16 [0.0, 0.12869266898444678, 0.05202451640834664]
+joint design 6 /16 [0.0, 0.19866360520466067, 0.09151676319163732]
+joint design 7 /16 [0.0, 0.16044299009913343, 0.0646687579771454]
+joint design 8 /16 [0.0, 0.16312334875430762, 0.0667877284423723]
+joint design 9 /16 [0.0, 0.1806509508069523, 0.07087885378461795]
+joint design 10 /16 [0.0, 0.21495898081344883, 0.13605324106958394]
+joint design 11 /16 [0.0, 0.2909523756329631, 0.14630317699960055]
+joint design 12 /16 [0.0, 0.1611736918682815, 0.06892418876714522]
+joint design 13 /16 [0.0, 0.12115400876935457, 0.05192703694339113]
+joint design 14 /16 [0.0, 0.17143859253813487, 0.05699175475794557]
+joint design 15 /16 [0.0, 0.14671549167741116, 0.05653194368509272]
+joint design 16 /16 [0.0, 0.16027616208075915, 0.06506913576311285]
+base full 10 /82
+base full 20 /82
+base full 30 /82
+base full 40 /82
+base full 50 /82
+base full 60 /82
+base full 70 /82
+base full 80 /82
+geometry full 10 /82
+geometry full 20 /82
+geometry full 30 /82
+geometry full 40 /82
+geometry full 50 /82
+geometry full 60 /82
+geometry full 70 /82
+geometry full 80 /82
+joint full 10 /82
+joint full 20 /82
+joint full 30 /82
+joint full 40 /82
+joint full 50 /82
+joint full 60 /82
+joint full 70 /82
+joint full 80 /82
+DONE
