@@ -1,0 +1,87 @@
+{
+  "seed": 2,
+  "mode": "paired",
+  "lr": 0.004,
+  "best_epoch": 30,
+  "best_val": 0.9256944444444445,
+  "epoch": 60,
+  "history": [
+    {
+      "epoch": 0,
+      "tag": "scheduled",
+      "accuracy": 0.10162037037037037,
+      "frames": 0,
+      "validation_frames": 8640,
+      "updates": 0
+    },
+    {
+      "epoch": 10,
+      "tag": "scheduled",
+      "accuracy": 0.9003472222222222,
+      "frames": 425130,
+      "validation_frames": 17280,
+      "updates": 240
+    },
+    {
+      "epoch": 13.541666666666666,
+      "tag": "budget",
+      "accuracy": 0.9026620370370371,
+      "frames": 575757,
+      "validation_frames": 25920,
+      "updates": 325
+    },
+    {
+      "epoch": 20,
+      "tag": "scheduled",
+      "accuracy": 0.8883101851851852,
+      "frames": 850260,
+      "validation_frames": 34560,
+      "updates": 480
+    },
+    {
+      "epoch": 30,
+      "tag": "scheduled",
+      "accuracy": 0.9256944444444445,
+      "frames": 1275390,
+      "validation_frames": 43200,
+      "updates": 720
+    },
+    {
+      "epoch": 40,
+      "tag": "scheduled",
+      "accuracy": 0.8725694444444444,
+      "frames": 1700520,
+      "validation_frames": 51840,
+      "updates": 960
+    },
+    {
+      "epoch": 50,
+      "tag": "scheduled",
+      "accuracy": 0.8869212962962963,
+      "frames": 2125650,
+      "validation_frames": 60480,
+      "updates": 1200
+    },
+    {
+      "epoch": 60,
+      "tag": "scheduled",
+      "accuracy": 0.9189814814814815,
+      "frames": 2550780,
+      "validation_frames": 69120,
+      "updates": 1440
+    }
+  ],
+  "elapsed_seconds": 27.660363900005905,
+  "training_ledger": {
+    "main": 1723500,
+    "reference": 2481840,
+    "reverse": 827280,
+    "frames": 2550780
+  },
+  "validation_ledger": {
+    "main": 69120,
+    "reference": 0,
+    "reverse": 0,
+    "frames": 69120
+  }
+}

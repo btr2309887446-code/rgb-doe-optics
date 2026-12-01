@@ -1,0 +1,7 @@
+{
+  "seed": 1,
+  "k": 24,
+  "shuffle": true,
+  "epoch": 110,
+  "validation_noisy": 0.11527777777777778
+}

@@ -1,0 +1,111 @@
+{
+  "seed": 0,
+  "mode": "paired",
+  "lr": 0.004,
+  "best_epoch": 60,
+  "best_val": 0.9293981481481481,
+  "epoch": 90,
+  "history": [
+    {
+      "epoch": 0,
+      "tag": "scheduled",
+      "accuracy": 0.08888888888888889,
+      "frames": 0,
+      "validation_frames": 8640,
+      "updates": 0
+    },
+    {
+      "epoch": 10,
+      "tag": "scheduled",
+      "accuracy": 0.882175925925926,
+      "frames": 425130,
+      "validation_frames": 17280,
+      "updates": 240
+    },
+    {
+      "epoch": 13.541666666666666,
+      "tag": "budget",
+      "accuracy": 0.8685185185185185,
+      "frames": 575757,
+      "validation_frames": 25920,
+      "updates": 325
+    },
+    {
+      "epoch": 20,
+      "tag": "scheduled",
+      "accuracy": 0.8986111111111111,
+      "frames": 850260,
+      "validation_frames": 34560,
+      "updates": 480
+    },
+    {
+      "epoch": 30,
+      "tag": "scheduled",
+      "accuracy": 0.8907407407407407,
+      "frames": 1275390,
+      "validation_frames": 43200,
+      "updates": 720
+    },
+    {
+      "epoch": 40,
+      "tag": "scheduled",
+      "accuracy": 0.9200231481481481,
+      "frames": 1700520,
+      "validation_frames": 51840,
+      "updates": 960
+    },
+    {
+      "epoch": 50,
+      "tag": "scheduled",
+      "accuracy": 0.8993055555555556,
+      "frames": 2125650,
+      "validation_frames": 60480,
+      "updates": 1200
+    },
+    {
+      "epoch": 60,
+      "tag": "scheduled",
+      "accuracy": 0.9293981481481481,
+      "frames": 2550780,
+      "validation_frames": 69120,
+      "updates": 1440
+    },
+    {
+      "epoch": 70,
+      "tag": "scheduled",
+      "accuracy": 0.9098379629629629,
+      "frames": 2975910,
+      "validation_frames": 77760,
+      "updates": 1680
+    },
+    {
+      "epoch": 80,
+      "tag": "scheduled",
+      "accuracy": 0.9201388888888888,
+      "frames": 3401040,
+      "validation_frames": 86400,
+      "updates": 1920
+    },
+    {
+      "epoch": 90,
+      "tag": "scheduled",
+      "accuracy": 0.8851851851851852,
+      "frames": 3826170,
+      "validation_frames": 95040,
+      "updates": 2160
+    }
+  ],
+  "elapsed_seconds": 44.68688760000077,
+  "training_ledger": {
+    "main": 2585250,
+    "reference": 3722760,
+    "reverse": 1240920,
+    "frames": 3826170
+  },
+  "validation_ledger": {
+    "main": 95040,
+    "reference": 0,
+    "reverse": 0,
+    "frames": 95040
+  }
+}

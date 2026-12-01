@@ -1,0 +1,65 @@
+{
+  "base_lock": "0dba7e9a3b476f345ed0cd7f28c00aa4d066dcf01cdd4bf0af74709ea4ed4eec",
+  "models": {
+    "paired_0": {
+      "path": "paired_0_0.004\\best.npy",
+      "sha": "37a41c3db1d845ad0cc9a330983c8fc5e8f195dbb5d1673659bb7a6cfc47e9e8"
+    },
+    "budget_0": {
+      "path": "paired_0_0.004\\budget.npy",
+      "sha": "710e7d7efcbf17e92a1bf329dcc106ff7ede88a46325193b8319f6fd437df4a5"
+    },
+    "shuffled_0": {
+      "path": "shuffled_0_0.004\\best.npy",
+      "sha": "db0c20f5e86776fb9c733b65aeb1659473612bcd2aa33c3d8e3841b386e21566"
+    },
+    "paired_1": {
+      "path": "paired_1_0.004\\best.npy",
+      "sha": "9337235ccecbb3e68e8ad9130b6cb307f0b648504aba345e403c59274fac0cb1"
+    },
+    "budget_1": {
+      "path": "paired_1_0.004\\budget.npy",
+      "sha": "f3085d0b4043431a5a35e0af3281a8c9d57752001886a54ea14e6b1488d4269b"
+    },
+    "shuffled_1": {
+      "path": "shuffled_1_0.004\\best.npy",
+      "sha": "baf6fa96f4c9ceedc732fb6fd4006960c5a3753ba34c6b290fee89676e3ac4f4"
+    },
+    "paired_2": {
+      "path": "paired_2_0.004\\best.npy",
+      "sha": "573baffd2e0785c786278d1f896cba82705833b9c25f75db63f15b59c34bb807"
+    },
+    "budget_2": {
+      "path": "paired_2_0.004\\budget.npy",
+      "sha": "c63564babded6de207df7ec32b0625d1178f889e0d0a5428a3937d717426f377"
+    },
+    "shuffled_2": {
+      "path": "shuffled_2_0.004\\best.npy",
+      "sha": "f30fe91be54608f09c114b5a47c2da3e1424624478078447d529b64b08f09693"
+    },
+    "fine_paired_0": {
+      "path": "fine_paired_0_0.004\\best.npy",
+      "sha": "37a41c3db1d845ad0cc9a330983c8fc5e8f195dbb5d1673659bb7a6cfc47e9e8"
+    },
+    "fine_shuffled_0": {
+      "path": "fine_shuffled_0_0.004\\best.npy",
+      "sha": "47551c856232bd9c62dec1dbaa25117bf1c41cf04ac38303af83a3b25ed491eb"
+    },
+    "fine_paired_1": {
+      "path": "fine_paired_1_0.004\\best.npy",
+      "sha": "9337235ccecbb3e68e8ad9130b6cb307f0b648504aba345e403c59274fac0cb1"
+    },
+    "fine_shuffled_1": {
+      "path": "fine_shuffled_1_0.004\\best.npy",
+      "sha": "30a8e96f1618e0e16861e466628cfdd468598c81522e3232921743dd67b0f737"
+    },
+    "fine_paired_2": {
+      "path": "fine_paired_2_0.004\\best.npy",
+      "sha": "bfd279298c9edfad1f903c312f4401c664e00a388d0a0bc1c0dd65f6dc163aa6"
+    },
+    "fine_shuffled_2": {
+      "path": "fine_shuffled_2_0.004\\best.npy",
+      "sha": "56c05c164177ecd3b7ff5931e9bcdd7f53efcf804c0bac44f3ff74bb795d70e5"
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "uci_sha": "0d7b054fea010270e9b3f06411c654c5e59547732ad626381980baffe0a23fb0",
+  "split_sizes": {
+    "train": 1149,
+    "val": 288,
+    "project": 360,
+    "external": 3823
+  },
+  "content_overlap_ignoring_brightness": {
+    "train_val": 0,
+    "train_project": 0,
+    "train_external": 0,
+    "val_project": 0,
+    "val_external": 0,
+    "project_external": 0
+  },
+  "model_sha": {
+    "fresh_8_true_0": "741ff767bb0d450967c892445fd003e30279ca05c5aef30f81c20ce7ea4c5244",
+    "fresh_8_true_1": "430928174302118c4d34fe565c47aa7045fada8685fc1962287fc65d1750b246",
+    "fresh_8_true_2": "124f92c47a840025849f783e82af64a565af773f0365d78fd8a605a1f4009bb9",
+    "fresh_24_true_0": "cc01f9d969ee5cbcba024bed8b714f87738dbf06dcf35fd838862f8cacec5e80",
+    "fresh_24_true_1": "f66c7af48e7367f9debc627693cb3de514b691532a067752069caa9b5e5289a0",
+    "fresh_24_true_2": "2bfc40bf8a69e95003556035d1f24481d03e37f6e33ee2be533d576b25b4adc4",
+    "fresh_24_shuffle_0": "5e07199f400db14d24ce5976356450989ff372f4918ade7dda64bc3a2b5225a8",
+    "fresh_24_shuffle_1": "90e82a476f35a740cad9f84d15b44f8f86f422318906cf95e22d543e9a577198",
+    "fresh_24_shuffle_2": "c1159f92a5190915f077e66ca42b494c42a24c2381b6aa5a98a840fccda44723",
+    "selected_0": "d58e6d11a3ec140f14b6f6bd7e1ed3eb0aa395aae46c4020c4aa75dc0c328c30",
+    "selected_1": "b0c95ae5dd6c1feb4c6fa0118cc638b48eb05df8a2c7252d6d057578a196119e",
+    "selected_2": "6597545191ea35ac6252b443e76b572c7d98e8966541c616687d4a412c969608"
+  },
+  "model_paths": {
+    "fresh_8_true_0": "fresh_8_true_0\\theta.npy",
+    "fresh_8_true_1": "fresh_8_true_1\\theta.npy",
+    "fresh_8_true_2": "fresh_8_true_2\\theta.npy",
+    "fresh_24_true_0": "fresh_24_true_0\\theta.npy",
+    "fresh_24_true_1": "fresh_24_true_1\\theta.npy",
+    "fresh_24_true_2": "fresh_24_true_2\\theta.npy",
+    "fresh_24_shuffle_0": "fresh_24_shuffle_0\\theta.npy",
+    "fresh_24_shuffle_1": "fresh_24_shuffle_1\\theta.npy",
+    "fresh_24_shuffle_2": "fresh_24_shuffle_2\\theta.npy",
+    "selected_0": "phase24_0\\theta.npy",
+    "selected_1": "phase24_1\\theta.npy",
+    "selected_2": "phase24_2\\theta.npy"
+  },
+  "image_sha": {
+    "project": "2c6ee61f958609c01e7cd5a01add3022a03df69aadc71f9efbab5de5bcf133f9",
+    "external": "43ede516baf6761181ccd93447d49cdc0105a1eec76864410ad588fe1750eac5"
+  },
+  "source_sha": {
+    "blind_audit.py": "ebeda54d392014e6f3ba338133b3438fa862f0100f55ac44cb943b7638969780",
+    "confirm.py": "edb043caeafe78c177c9d6fac074d66bf354aa3136e8e321120cd6eedcdfd121",
+    "controls.py": "ff734edecaa4d729f823c09b4ff9afb74c2f40b7f9b595d1013d3c849c6ca88b",
+    "count_feedback.py": "01b292a07cf4ed17d65345b5fdbb7f0009ec4d21ba091f7e52cd2b3c9f6f195c",
+    "directions.py": "403521fd7f11d01fe4dce82d64329b1f582f9542aa2c50043badd9717ad4ce87",
+    "feedback_phase.py": "118c83ea9280751edc76c71fb16e99e27dc739bd72645596e0bfd7ade32d1fd4",
+    "phase_search.py": "731b98bdd5fb2ad82c91c187557785ee028aacf7bf0f770d3132b63516e41d4f",
+    "ports.py": "85e0bc59c58b49e51f925c40ccdfe250e58fc3f766a679053a8ed979eb79d11a",
+    "report.py": "632a92770f47b3f9b3b9a8d246ca272db9a7bf9afb8e574ee33f3da377c17d40",
+    "sampling.py": "bbdc7ca305dfce82bd16de9258bb92e5ba3f523a45d881097c147f63dca110c1"
+  },
+  "project_ids_sha": "858e06590e0850a556962ba612e44ecab5e89e5b30db376638b792d616685a9b"
+}

@@ -1,0 +1,53 @@
+{
+  "seed": 2,
+  "mode": "paired",
+  "lr": 0.0005,
+  "best_epoch": 5,
+  "best_val": 0.9418981481481481,
+  "epoch": 20,
+  "history": [
+    {
+      "epoch": 0,
+      "accuracy": 0.9273148148148148,
+      "frames": 0,
+      "updates": 0
+    },
+    {
+      "epoch": 5,
+      "accuracy": 0.9418981481481481,
+      "frames": 212565,
+      "updates": 120
+    },
+    {
+      "epoch": 10,
+      "accuracy": 0.940625,
+      "frames": 425130,
+      "updates": 240
+    },
+    {
+      "epoch": 15,
+      "accuracy": 0.9385416666666667,
+      "frames": 637695,
+      "updates": 360
+    },
+    {
+      "epoch": 20,
+      "accuracy": 0.9271990740740741,
+      "frames": 850260,
+      "updates": 480
+    }
+  ],
+  "training_ledger": {
+    "main": 574500,
+    "reference": 827280,
+    "reverse": 275760,
+    "frames": 850260
+  },
+  "validation_ledger": {
+    "main": 43200,
+    "reference": 0,
+    "reverse": 0,
+    "frames": 43200
+  },
+  "elapsed_seconds": 30.34183010000197
+}

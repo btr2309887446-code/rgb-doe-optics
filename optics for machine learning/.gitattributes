@@ -1,0 +1,7 @@
+# Archived measurements and source manifests use SHA-256 of the exact file bytes.
+accuracy90/*.py -text
+optical_adjoint/*.py -text
+readout_optimization/*.py -text
+accuracy90/results/** -text
+optical_adjoint/results/** -text
+readout_optimization/results/** -text

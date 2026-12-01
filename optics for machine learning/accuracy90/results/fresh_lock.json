@@ -1,0 +1,68 @@
+{
+  "rows": [
+    {
+      "seed": 0,
+      "k": 8,
+      "shuffle": false,
+      "epoch": 170,
+      "validation_noisy": 0.8275462962962964
+    },
+    {
+      "seed": 1,
+      "k": 8,
+      "shuffle": false,
+      "epoch": 180,
+      "validation_noisy": 0.7868055555555556
+    },
+    {
+      "seed": 2,
+      "k": 8,
+      "shuffle": false,
+      "epoch": 180,
+      "validation_noisy": 0.7952546296296296
+    },
+    {
+      "seed": 0,
+      "k": 24,
+      "shuffle": false,
+      "epoch": 160,
+      "validation_noisy": 0.9503472222222223
+    },
+    {
+      "seed": 1,
+      "k": 24,
+      "shuffle": false,
+      "epoch": 140,
+      "validation_noisy": 0.9542824074074076
+    },
+    {
+      "seed": 2,
+      "k": 24,
+      "shuffle": false,
+      "epoch": 160,
+      "validation_noisy": 0.954513888888889
+    },
+    {
+      "seed": 0,
+      "k": 24,
+      "shuffle": true,
+      "epoch": 20,
+      "validation_noisy": 0.1087962962962963
+    },
+    {
+      "seed": 1,
+      "k": 24,
+      "shuffle": true,
+      "epoch": 110,
+      "validation_noisy": 0.11527777777777778
+    },
+    {
+      "seed": 2,
+      "k": 24,
+      "shuffle": true,
+      "epoch": 20,
+      "validation_noisy": 0.12233796296296297
+    }
+  ],
+  "policy": "Confirm all nine as specified; no selection across controls."
+}

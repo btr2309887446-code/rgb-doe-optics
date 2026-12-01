@@ -1,0 +1,63 @@
+{
+  "seed": 0,
+  "mode": "drift",
+  "lr": 0.004,
+  "best_epoch": 20,
+  "best_val": 0.896875,
+  "epoch": 30,
+  "history": [
+    {
+      "epoch": 0,
+      "tag": "scheduled",
+      "accuracy": 0.08888888888888889,
+      "frames": 0,
+      "validation_frames": 8640,
+      "updates": 0
+    },
+    {
+      "epoch": 10,
+      "tag": "scheduled",
+      "accuracy": 0.8837962962962963,
+      "frames": 425130,
+      "validation_frames": 17280,
+      "updates": 240
+    },
+    {
+      "epoch": 13.541666666666666,
+      "tag": "budget",
+      "accuracy": 0.8778935185185185,
+      "frames": 575757,
+      "validation_frames": 25920,
+      "updates": 325
+    },
+    {
+      "epoch": 20,
+      "tag": "scheduled",
+      "accuracy": 0.896875,
+      "frames": 850260,
+      "validation_frames": 34560,
+      "updates": 480
+    },
+    {
+      "epoch": 30,
+      "tag": "scheduled",
+      "accuracy": 0.8924768518518519,
+      "frames": 1275390,
+      "validation_frames": 43200,
+      "updates": 720
+    }
+  ],
+  "elapsed_seconds": 14.227931200002786,
+  "training_ledger": {
+    "main": 861750,
+    "reference": 1240920,
+    "reverse": 413640,
+    "frames": 1275390
+  },
+  "validation_ledger": {
+    "main": 43200,
+    "reference": 0,
+    "reverse": 0,
+    "frames": 43200
+  }
+}

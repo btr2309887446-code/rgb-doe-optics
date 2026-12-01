@@ -1,0 +1,13 @@
+{
+  "winner": "C_spsa",
+  "baseline": "B_spsa",
+  "baseline_accuracy": 0.5945601851851853,
+  "accuracy": 0.638425925925926,
+  "gain": 0.04386574074074068,
+  "eligible": [
+    "B_spsa",
+    "C_spsa",
+    "C_grouped"
+  ],
+  "passed": false
+}

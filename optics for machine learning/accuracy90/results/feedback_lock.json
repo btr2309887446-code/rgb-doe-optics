@@ -1,0 +1,12 @@
+{
+  "name": "tiles16",
+  "validation": {
+    "ports20": 0.7069444444444445,
+    "masked16": 0.8061342592592592,
+    "tiles8": 0.7955246913580246,
+    "tiles16": 0.8559413580246913
+  },
+  "epochs": 160,
+  "temperature": 55.0,
+  "evaluation": "Fixed original test and independent UCI optdigits.tra; no fitting on either."
+}

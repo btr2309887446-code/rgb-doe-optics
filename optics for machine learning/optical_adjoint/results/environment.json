@@ -1,0 +1,16 @@
+{
+  "python": "3.13.7",
+  "torch": "2.11.0+cu130",
+  "cuda": "13.0",
+  "report_device": "CPU",
+  "numpy": "2.2.6",
+  "training_host_gpu_observed": "NVIDIA GeForce RTX 5060 Ti",
+  "scipy": "1.16.3",
+  "sklearn": "1.8.0",
+  "dependencies": {
+    "src\\optical_ml.py": "ade09cf1f52954461bbdad83784c5c9525bc0350c34c08de85dfdc052a9a9fed",
+    "src\\nonlinear_ml.py": "23410ee8537ee8554673dbd6832a90d9e4b652303d47311cdc638e2a791c2499",
+    "readout_optimization\\readouts.py": "b8d68ad11af63be31b9c4864de20559f9c564346881c5e729b4bf760cfd363de",
+    "accuracy90\\blind_audit.py": "ebeda54d392014e6f3ba338133b3438fa862f0100f55ac44cb943b7638969780"
+  }
+}

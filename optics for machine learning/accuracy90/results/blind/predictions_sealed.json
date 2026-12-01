@@ -1,0 +1,29 @@
+{
+  "lock_sha": "ac41b5ecb04b72bd24b6cd5626d682edb2c7b6a7b162665a94ae1eebad1ae493",
+  "predictions": {
+    "project_fresh_8_true_0.npz": "45d7401bc7e7b203c8ef93591f44c5bc8345cafcf65a34b7548b347f805cd79e",
+    "project_fresh_8_true_1.npz": "67be6e1ccabdf010c3e2fde153dc92470ae38250e7e94b8ae682c707ec578b44",
+    "project_fresh_8_true_2.npz": "bd66f26394b18657a1d811e32a7764eab6255b2ee0b7edaeaa6d8de450f15071",
+    "project_fresh_24_true_0.npz": "c40d4d7ec17a9e530c588c59c57598d4cc9d83a8e11f21e3672c9a41c98cf73c",
+    "project_fresh_24_true_1.npz": "072a4f88bcdc004986bb0800a7c9a32313e95f545cc330983177f7b955ba326e",
+    "project_fresh_24_true_2.npz": "238461bf964b55fe13ece1feed02022b33e1931656cdcfb20073dd3762fddd4e",
+    "project_fresh_24_shuffle_0.npz": "31cd42dddf9b5ddf8961cebb4cda63783037823d3c7541e1203427460a860be7",
+    "project_fresh_24_shuffle_1.npz": "5a42449a401278afdddba7da53a74ba5b5a417e8158febaa5d23c36899726849",
+    "project_fresh_24_shuffle_2.npz": "1984d3e949c417d87c0840fa0d559df030111729d1a464979a3cc0c9ef270d9b",
+    "project_selected_0.npz": "3433b4371666d79e9e839c63e3446f6b279651872add4edaa52390d7384c500f",
+    "project_selected_1.npz": "7e7d49f6d17f0c3b26ec9444ac88173b0b93a11d6c9e796e6dc04f7e73f5e18d",
+    "project_selected_2.npz": "00a3d2bb4088f66dcb3398f44aab6225bfd8ce0251c678384b5ca19a01223a18",
+    "external_fresh_8_true_0.npz": "425a56e35c1f5f7324a7110b7a40936ccb99366f3ce7921f5a5880dd8ff39f09",
+    "external_fresh_8_true_1.npz": "91a6c514239d7dda0e5149329dbaee999147d877d801f3b15b3494f7b74cd533",
+    "external_fresh_8_true_2.npz": "c54faa14aa6fcab3e98e6588a30b8e16bab6122c2dbccffd45cf5f5c9d9374f5",
+    "external_fresh_24_true_0.npz": "364f0d978bfa7c081fb23de00aecb5ed34fefff10672b5e3e7c73a768ef5b897",
+    "external_fresh_24_true_1.npz": "8c94db27181371fba93725dffe3c02a253af85c773088becbc9c4ddf6831b244",
+    "external_fresh_24_true_2.npz": "d646b8616c57eb1c6bb84a4aa4499009f04883773a0ad77586a1b1ef8b0793cf",
+    "external_fresh_24_shuffle_0.npz": "670634f0416f8723785d7d291e6c4b35e719f0271bdc005088a0a528c7d4fac0",
+    "external_fresh_24_shuffle_1.npz": "6e7dd465f149ddcc41f4ed254d07cf210ab268e329d45773cd31689e2487903f",
+    "external_fresh_24_shuffle_2.npz": "09fd24343dbaf5fc075c8b8a53fb39d8dfd032d1ed11f5b899aa580546a32215",
+    "external_selected_0.npz": "ce334aeb4173fa55dbf140c7888582a3af3d77dd992a3bd5fd2927d3133af01e",
+    "external_selected_1.npz": "855655e782de7af6949b834c3177f4c98863f27c5e7d456ba6d40ed8f9d4d03e",
+    "external_selected_2.npz": "6261d0da89e4115e582583507863f0b6c2680e83981f17fe0d5905df54d4e8af"
+  }
+}

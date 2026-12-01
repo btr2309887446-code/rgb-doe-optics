@@ -1,0 +1,33 @@
+{
+  "source_sha256": {
+    "run.py": "becdd92a333b2e9d7cd4a27e85f27bb5a35d302bd826f56b20cc49f95aaf276e",
+    "readouts.py": "b8d68ad11af63be31b9c4864de20559f9c564346881c5e729b4bf760cfd363de",
+    "nonlinear_ml.py": "23410ee8537ee8554673dbd6832a90d9e4b652303d47311cdc638e2a791c2499",
+    "optical_ml.py": "ade09cf1f52954461bbdad83784c5c9525bc0350c34c08de85dfdc052a9a9fed"
+  },
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "photons": 171401.6008916942,
+  "device": "cuda",
+  "torch_version": "2.11.0+cu130",
+  "device_name": "NVIDIA GeForce RTX 5060 Ti",
+  "archive_sha256": "13c8446f187b605928ffce4b8f52eea4951fb9d359ce06be084196f6550f5212",
+  "split_sizes": {
+    "train": 1149,
+    "val": 288,
+    "test": 360
+  },
+  "train_grid": 64,
+  "validation_grid": 128,
+  "adam_epochs": 100,
+  "adam_batch": 48,
+  "spsa_steps": 3000,
+  "batch": 24,
+  "directions": 4,
+  "temperature_multiplier": 10,
+  "efficiency_weight": 0.1,
+  "noise_repeats": 30
+}
